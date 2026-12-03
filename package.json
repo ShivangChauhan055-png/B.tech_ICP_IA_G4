@@ -1,0 +1,25 @@
+{
+  "name": "relay-quiz-arena",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "concurrently -k \"npm run dev -w server\" \"npm run dev -w client\"",
+    "start": "npm run start -w server",
+    "build": "npm run build -w client",
+    "test": "node --test server/test/*.test.js",
+    "seed": "npm run seed -w server",
+    "load": "node loadtest/join-and-answer.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "socket.io-client": "^4.8.1",
+    "mongodb-memory-server": "^10.2.3"
+  }
+}
