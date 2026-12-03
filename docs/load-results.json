@@ -1,0 +1,14 @@
+{
+  "startedAt": "2026-12-03T11:21:14.598Z",
+  "target": "Windows loopback / ephemeral MongoDB",
+  "playersRequested": 300,
+  "playersJoined": 300,
+  "answersAccepted": 300,
+  "answersPersisted": 300,
+  "joinTotalMs": 639,
+  "joinP95Ms": 615,
+  "answerAckP95Ms": 11,
+  "errors": 0,
+  "examples": [],
+  "passed": true
+}
